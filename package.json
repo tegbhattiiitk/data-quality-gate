@@ -1,0 +1,11 @@
+{
+  "name": "data-quality-gate",
+  "version": "1.0.0",
+  "description": "Local data quality gate: CSV + editable rule file -> findings by severity -> pass/warn/block decision with row IDs.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}

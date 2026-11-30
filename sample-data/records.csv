@@ -1,0 +1,7 @@
+ID,Name,Email,Age,Status
+1,Alice,alice@example.com,30,Active
+2,Bob,,45,Inactive
+,Carol,carol@example.com,29,Pending
+4,Dave,dave@example.com,200,Unknown
+2,Eve,eve@example.com,33,Active
+6,Frank,frank@example.com,55,Active

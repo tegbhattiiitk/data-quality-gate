@@ -1,0 +1,9 @@
+{
+  "idColumn": "ID",
+  "rules": [
+    { "column": "ID", "type": "required", "severity": "block" },
+    { "column": "ID", "type": "unique", "severity": "block" },
+    { "column": "Age", "type": "range", "min": 0, "max": 120, "severity": "warn" },
+    { "column": "Status", "type": "allowedValues", "values": ["Active", "Inactive", "Pending"], "severity": "warn" }
+  ]
+}
